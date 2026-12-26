@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Concurso de tapas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Entra, vota las tapas y descubre a la ganadora.">
+<meta property="og:title" content="Concurso de tapas"><meta property="og:description" content="Entra, vota las tapas y descubre a la ganadora.">
+<meta name="theme-color" content="#1b0a10"><meta name="robots" content="noindex"><meta name="referrer" content="same-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3v26' stroke='%23c98b3c' stroke-width='2'/%3E%3Ccircle cx='16' cy='10' r='7' fill='%2383982b'/%3E%3Ccircle cx='16' cy='23' r='7' fill='%2383982b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div id="stage"><canvas id="c" aria-hidden="true"></canvas><h1 id="title">Concurso de tapas</h1></div>
+<p id="msg" role="alert" hidden></p>
+<main><nav hidden id="nav" aria-label="Secciones"><button id="t-votar" data-tab="votar">Concurso</button><button id="t-org" data-tab="org">Organizar</button></nav>
+<section id="view"><p>Cargando…</p></section></main>
+<script src="vendor/qr.js"></script><script type="module" src="app.js"></script></body></html>
